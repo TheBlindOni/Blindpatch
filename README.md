@@ -24,7 +24,7 @@ BlindPatch speaks through NVDA, or Windows' built-in voice if no screen reader i
 
 ## Install
 
-1. Download the latest release zip and extract it.
+1. Download [BlindPatch-v1.0.zip](https://github.com/TheBlindOni/BlindPatch/raw/main/BlindPatch-v1.0.zip) and extract it.
 2. Copy the `BlindPatch` folder into `Dispatch\Dispatch\Binaries\Win64\Mods\`
 3. Open `Mods\mods.txt` and add this line above the Keybinds line: `BlindPatch : 1`
    If there is a `mods.json`, also add `{ "mod_name": "BlindPatch", "mod_enabled": true }` to its list.
