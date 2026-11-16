@@ -31,7 +31,13 @@ In Steam, open your Library, select Dispatch, open its context menu (Shift+F10 o
 
 ## Install
 
-### Step 1: UE4SS (skip if you already have it)
+### Easiest: Accessibility Mod Manager (beta)
+
+BlindPatch is on Amethyst's [Accessibility Mod Manager](https://github.com/RealAmethyst/AccessibilityModManager). In the manager, open the Authors tab, choose Sources, add **TheBlindOni**, then install BlindPatch for Dispatch. It includes UE4SS, so that one install is all you need. It is listed as a beta for now.
+
+### By hand
+
+#### Step 1: UE4SS (skip if you already have it)
 
 1. On the [UE4SS experimental-latest page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest), open the Assets list and download the newest zip whose name starts with `UE4SS_v3` (the one starting with `zDEV` is for mod makers).
 2. Extract everything in it straight into the `Win64` folder above, so `dwmapi.dll` sits in `Win64` next to the game's .exe file.
@@ -39,7 +45,7 @@ In Steam, open your Library, select Dispatch, open its context menu (Shift+F10 o
 
 Newer UE4SS builds put their `Mods` folder inside a `ue4ss` folder (`Win64\ue4ss\Mods`); older ones put it straight in `Win64\Mods`. Wherever your `Mods` folder is, that is the one to use below. BlindPatch works in either.
 
-### Step 2: BlindPatch
+#### Step 2: BlindPatch
 
 1. Download [BlindPatch-v1.0.zip](https://github.com/TheBlindOni/BlindPatch/raw/main/BlindPatch-v1.0.zip) and extract it.
 2. Copy the `BlindPatch` folder into that `Mods` folder.
